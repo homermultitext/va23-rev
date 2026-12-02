@@ -1,6 +1,4 @@
-#!relationsetcatalog
-urn|urn:cite2:hmt:dse.v1:
-label|Collection of all DSE records for HMT project MSS
-psg|CtsUrn
-img|Cite2Urn
-surface|Cite2Urn
+// Declaration of the DSE relation set (see the HMT release, `urn:cite2:hmt:hmtdse.v1:all`).
+#!datamodels
+Collection|Model|Label|Description
+urn:cite2:hmt:hmtdse.v1:all|urn:cite2:cite:datamodels.v1:dsemodel|Passage of text in a digital scholarly edition|Relations of text, manuscript page and documentary image for all edited texts

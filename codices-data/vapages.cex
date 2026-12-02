@@ -1,19 +1,4 @@
-#!datamodels
-Collection|Model|Label|Description
-urn:cite2:hmt:msA.v1:|urn:cite2:hmt:datamodels.v1:codexmodel|Model of Venetus A codex|The Venetus A manuscript in the CITE model of a sequence of text-bearing surfaces
-
-#!citecollections
-URN|Description|Labelling property|Ordering property|License
-urn:cite2:hmt:msA.v1:|Venetus A manuscript|urn:cite2:hmt:msA.v1.label:|urn:cite2:hmt:msA.v1.sequence:|CC-attribution-share-alike
-
-#!citeproperties
-Property|Label|Type|Authority list
-urn:cite2:hmt:msA.v1.sequence:|Page sequence|Number|
-urn:cite2:hmt:msA.v1.urn:|URN|Cite2Urn|
-urn:cite2:hmt:msA.v1.rv:|Recto or Verso|String|recto,verso
-urn:cite2:hmt:msA.v1.label:|Label|String|
-urn:cite2:hmt:msA.v1.image:|TBS image|Cite2Urn|
-
+// The pages of the codex; the collection is declared in the codices-catalog directory.
 #!citedata
 sequence|urn|rv|label|image
 -2|urn:cite2:hmt:msA.v1:insidefrontcover|verso|Venetus A (Marciana 454 = 822), inside front cover|urn:cite2:hmt:vaimg.2017a:VAMSInside_front_cover_versoN_0500

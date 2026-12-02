@@ -1,7 +1,7 @@
 #!citerelationset
 urn|urn:cite2:hmt:dse.v1:msA_23
 label|Collection of DSE records for Venetus A, Iliad 23
-psg|img|surface
+passage|imageroi|surface
 
 urn:cts:greekLit:tlg0012.tlg001.msA:23.1|urn:cite2:hmt:vaimg.2017a:VA292VN_0794@0.416,0.5004,0.486,0.0654|urn:cite2:hmt:msA.v1:292v
 urn:cts:greekLit:tlg0012.tlg001.msA:23.2|urn:cite2:hmt:vaimg.2017a:VA292VN_0794@0.492,0.5334,0.351,0.024|urn:cite2:hmt:msA.v1:292v

@@ -1,0 +1,1 @@
+Copies of apps from `hmt-app`'s `dist` directory go here.

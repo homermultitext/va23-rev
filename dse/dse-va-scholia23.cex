@@ -1,6 +1,6 @@
 #!citerelationset
-urn|urn:cite2:hmt:dse.v1:msA_sch23
-label|Collection of DSE records for scholia to book 23, Venetus A
+urn|urn:cite2:hmt:hmtdse.v1:all
+label|Homer Multitext project indexing of digital scholarly editions
 passage|imageroi|surface
 
 urn:cts:greekLit:tlg5026.msAext.hmt:23.2016|urn:cite2:hmt:vaimg.2017a:VA302RN_0472@0.136,0.6409,0.07,0.0376|urn:cite2:hmt:msA.v1:302r

@@ -18,21 +18,29 @@ namespace|greekLit|http://chs.harvard.edu/ctsns/greekLit
 #!citecollections
 URN|Description|Labelling property|Ordering property|License
 urn:cite2:cite:datamodels.v1:|CITE data models|urn:cite2:cite:datamodels.v1.label:||Public domain
+urn:cite2:hmt:datamodels.v1:|HMT data models|urn:cite2:hmt:datamodels.v1.label:||Public domain
 
 #!citeproperties
 Property|Label|Type|Authority list
 urn:cite2:cite:datamodels.v1.urn:|Data model|Cite2Urn|
 urn:cite2:cite:datamodels.v1.label:|Label|String|
 urn:cite2:cite:datamodels.v1.description:|Description|String|  
+urn:cite2:hmt:datamodels.v1.urn:|Data model|Cite2Urn|
+urn:cite2:hmt:datamodels.v1.label:|Label|String|
+urn:cite2:hmt:datamodels.v1.description:|Description|String|
+
+// HMT models:
 
 #!citedata
 urn|label|description
-// HMT models:
 urn:cite2:hmt:datamodels.v1:codexmodel|HMT codex model|Codex with successive sheets with recto and verso faces
 
 urn:cite2:hmt:datamodels.v1:paragraphing|HMT text chunking model|HMT model of chunking of text in "paragraph" units.
 
 // Cite collection models:
+
+#!citedata
+urn|label|description
 urn:cite2:cite:datamodels.v1:imagemodel|Citable Image|Model of a citable image.  See http://cite-architecture.github.io/imagemodel/.
 urn:cite2:cite:datamodels.v1:dsemodel|Diplomatic Scholarly Edition|Diplomatic Scholarly Edition.  See https://cite-architecture.github.io/dsemodel/.
 
